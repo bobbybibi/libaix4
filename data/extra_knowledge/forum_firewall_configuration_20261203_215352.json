@@ -1,0 +1,20 @@
+[
+  {
+    "question": "What is discussed about Critical 21-year-old Linux flaw lets hackers bypass firewall rules?",
+    "answer": "Now I feel justified in always using ipv6.disable=1, never had a single problem by forgetting it exists. CVE-2026-139281 [1] is specific to ipv6. If it's an option it can be mitigated by disabling ipv6 on the server / dropping all ipv6 traffic on the firewall.[1] https://www.cve.org/CVERecord?id=CVE-2026-139281 Here we go! Brace for the onslaught of network non-specialists explaining why IPv6 isn't better than IPv4 in almost every way.BTW, it's not like IPv4 hasn't had recent issues[0].",
+    "domain": "internet",
+    "source": "hackernews:50751730"
+  },
+  {
+    "question": "Tell me about CVERecord",
+    "answer": "If it's an option it can be mitigated by disabling ipv6 on the server / dropping all ipv6 traffic on the firewall.[1] https://www.cve.org/CVERecord?id=CVE-2026-139281 Here we go!.",
+    "domain": "internet",
+    "source": "hackernews"
+  },
+  {
+    "question": "Tell me about BTW",
+    "answer": "Brace for the onslaught of network non-specialists explaining why IPv6 isn't better than IPv4 in almost every way.BTW, it's not like IPv4 hasn't had recent issues[0].",
+    "domain": "general",
+    "source": "hackernews"
+  }
+]
