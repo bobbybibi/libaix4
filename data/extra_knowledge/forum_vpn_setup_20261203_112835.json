@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What is discussed about Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth?",
+    "answer": "> If you can actually pre-share a key over a secure offline means, the security of the WireGuard protocol comes down to breaking that 256-bit ChaCha20 key, which isn't going to happen, rather than any asymmetric primitive.sneakernet is back baby! Love living in the cyberpunk future where crypto is cooked.\n(note: not a criticism of wireguard) I've always used the WireGuard pre-shared key option on my WireGuard servers.",
+    "domain": "wifi_security",
+    "source": "hackernews:50736464"
+  },
+  {
+    "question": "What is It's what gives me confidence that an open WireGuard port on the public internet?",
+    "answer": "It's what gives me confidence that an open WireGuard port on the public internet is safe.Whereas a public open SSH port has always seemed (and proved) dangerous, now more than ever.Thanks Jason!.",
+    "domain": "internet",
+    "source": "hackernews"
+  },
+  {
+    "question": "Tell me about AES",
+    "answer": "if both peers support it AES-256 should be used instead of chacha20.",
+    "domain": "general",
+    "source": "hackernews"
+  },
+  {
+    "question": "What is And this?",
+    "answer": "And this is how you should write technical updates.",
+    "domain": "general",
+    "source": "hackernews"
+  }
+]

@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-04-02T16:55:39.882605+00:00",
-    "source": "forum_crawler",
-    "topic": "Wi-Fi Security",
-    "entries": 487,
-    "source_breakdown": {
-      "stackexchange": 359,
-      "hackernews": 128
-    }
-  },
-  {
     "timestamp": "2026-04-02T16:58:38.136918+00:00",
     "source": "forum_crawler",
     "topic": "Network Troubleshooting",
@@ -4992,6 +4982,16 @@
     "source_breakdown": {
       "hackernews": 127,
       "stackexchange": 130
+    }
+  },
+  {
+    "timestamp": "2026-12-03T11:28:35.559249+00:00",
+    "source": "forum_crawler",
+    "topic": "VPN Setup",
+    "entries": 556,
+    "source_breakdown": {
+      "stackexchange": 417,
+      "hackernews": 139
     }
   }
 ]
