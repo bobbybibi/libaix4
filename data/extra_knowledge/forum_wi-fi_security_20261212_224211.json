@@ -1,0 +1,32 @@
+[
+  {
+    "question": "What is discussed about MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more?",
+    "answer": "Ouh. That's brutal.MediaTek is almost much the \"standard\" supplier for every  AP/Router  you can find in the world. Their SOCs are everywhere.OpenWRT loves them too. SoC vendors doing their usual SoC vendor thing nothing to see here. Buy the new SoC we just released if you want any updates. any idea if this is used in Unifi / TP-Link Omada / Firewalla / Mikrotik or any of the other prosumer stuff, or is this mostly limited to consumer-level hardware? This is what closed source give us.",
+    "domain": "wifi_security",
+    "source": "hackernews:50867581"
+  },
+  {
+    "question": "What is That's brutal.MediaTek?",
+    "answer": "That's brutal.MediaTek is almost much the \"standard\" supplier for every  AP/Router  you can find in the world.",
+    "domain": "networking",
+    "source": "hackernews"
+  },
+  {
+    "question": "What is Their SOCs?",
+    "answer": "Their SOCs are everywhere.OpenWRT loves them too.",
+    "domain": "general",
+    "source": "hackernews"
+  },
+  {
+    "question": "What is any idea if this?",
+    "answer": "any idea if this is used in Unifi / TP-Link Omada / Firewalla / Mikrotik or any of the other prosumer stuff, or is this mostly limited to consumer-level hardware?.",
+    "domain": "security",
+    "source": "hackernews"
+  },
+  {
+    "question": "What is Closed source softwares?",
+    "answer": "Closed source softwares are like trojan horses, we don't know what they are doing.",
+    "domain": "general",
+    "source": "hackernews"
+  }
+]
