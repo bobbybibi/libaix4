@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-04-02T17:07:18.673201+00:00",
-    "source": "forum_crawler",
-    "topic": "Network Monitoring",
-    "entries": 467,
-    "source_breakdown": {
-      "stackexchange": 361,
-      "hackernews": 106
-    }
-  },
-  {
     "timestamp": "2026-04-02T18:53:42.899460+00:00",
     "source": "forum_crawler",
     "topic": "Wi-Fi Security",
@@ -4986,6 +4976,16 @@
   },
   {
     "timestamp": "2026-12-12T22:42:11.398916+00:00",
+    "source": "forum_crawler",
+    "topic": "Wi-Fi Security",
+    "entries": 490,
+    "source_breakdown": {
+      "stackexchange": 361,
+      "hackernews": 129
+    }
+  },
+  {
+    "timestamp": "2026-12-13T10:15:27.560735+00:00",
     "source": "forum_crawler",
     "topic": "Wi-Fi Security",
     "entries": 490,
