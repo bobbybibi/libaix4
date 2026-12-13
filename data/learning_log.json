@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-04-02T18:53:42.899460+00:00",
-    "source": "forum_crawler",
-    "topic": "Wi-Fi Security",
-    "entries": 487,
-    "source_breakdown": {
-      "stackexchange": 359,
-      "hackernews": 128
-    }
-  },
-  {
     "timestamp": "2026-04-02T18:56:42.769729+00:00",
     "source": "forum_crawler",
     "topic": "Network Troubleshooting",
@@ -4992,6 +4982,16 @@
     "source_breakdown": {
       "stackexchange": 361,
       "hackernews": 129
+    }
+  },
+  {
+    "timestamp": "2026-12-13T17:32:38.343260+00:00",
+    "source": "forum_crawler",
+    "topic": "Firewall Configuration",
+    "entries": 524,
+    "source_breakdown": {
+      "stackexchange": 401,
+      "hackernews": 123
     }
   }
 ]

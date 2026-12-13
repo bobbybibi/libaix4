@@ -1,0 +1,20 @@
+[
+  {
+    "question": "What is discussed about Show HN: Binos – A SQL GUI for remote SQLite databases?",
+    "answer": "Binos is a SQL GUI for remote SQLite databases.It uses Tailscale to serve a private HTTPS url to your tailnet. It has an embedded Tailscale client and only requires outbound internet access, so no firewall configuration or sidecar processes are needed.I built this as I use SQLite often but there seems to be no decent GUI for remote SQLite databases.",
+    "domain": "internet",
+    "source": "hackernews:50876542"
+  },
+  {
+    "question": "What is Binos?",
+    "answer": "Binos is a SQL GUI for remote SQLite databases.It uses Tailscale to serve a private HTTPS url to your tailnet.",
+    "domain": "internet",
+    "source": "hackernews"
+  },
+  {
+    "question": "Tell me about SQLite",
+    "answer": "It has an embedded Tailscale client and only requires outbound internet access, so no firewall configuration or sidecar processes are needed.I built this as I use SQLite often but there seems to be no decent GUI for remote SQLite databases.",
+    "domain": "security",
+    "source": "hackernews"
+  }
+]
