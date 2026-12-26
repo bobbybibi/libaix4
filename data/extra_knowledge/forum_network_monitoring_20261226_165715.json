@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is discussed about Show HN: SNMP Browser for Windows with a built-in MCP server?",
+    "answer": "I added a built in MCP server to the SNMP Browser to allow hybrid access: you can work with your network devices manually through the desktop interface, or through an AI agent that uses the same application, device profiles, and MIB files.",
+    "domain": "general",
+    "source": "hackernews:51062844"
+  },
+  {
+    "question": "Tell me about MCP",
+    "answer": "I added a built in MCP server to the SNMP Browser to allow hybrid access: you can work with your network devices manually through the desktop interface, or through an AI agent that uses the same application, device profiles, and MIB files.",
+    "domain": "general",
+    "source": "hackernews"
+  }
+]

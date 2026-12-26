@@ -1,15 +1,5 @@
 [
   {
-    "timestamp": "2026-04-02T18:59:35.114578+00:00",
-    "source": "forum_crawler",
-    "topic": "Firewall Configuration",
-    "entries": 522,
-    "source_breakdown": {
-      "stackexchange": 401,
-      "hackernews": 121
-    }
-  },
-  {
     "timestamp": "2026-04-02T19:02:33.445119+00:00",
     "source": "forum_crawler",
     "topic": "VPN Setup",
@@ -4991,6 +4981,16 @@
     "entries": 144,
     "source_breakdown": {
       "hackernews": 144
+    }
+  },
+  {
+    "timestamp": "2026-12-26T16:57:15.683589+00:00",
+    "source": "forum_crawler",
+    "topic": "Network Monitoring",
+    "entries": 470,
+    "source_breakdown": {
+      "stackexchange": 362,
+      "hackernews": 108
     }
   }
 ]
