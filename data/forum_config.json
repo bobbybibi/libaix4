@@ -84,32 +84,32 @@
       ]
     }
   ],
-  "last_crawl": "2026-12-27T06:39:25.658595+00:00",
+  "last_crawl": "2026-12-27T07:19:27.771855+00:00",
   "stats": {
     "Wi-Fi Security": {
       "total_crawled": 72064,
-      "crawl_count": 3696,
-      "last_crawl": "2026-12-27T06:39:25.658560+00:00"
+      "crawl_count": 3697,
+      "last_crawl": "2026-12-27T07:19:27.771818+00:00"
     },
     "Network Troubleshooting": {
       "total_crawled": 95465,
-      "crawl_count": 3696,
-      "last_crawl": "2026-12-27T06:39:25.658583+00:00"
+      "crawl_count": 3697,
+      "last_crawl": "2026-12-27T07:19:27.771844+00:00"
     },
     "Firewall Configuration": {
       "total_crawled": 80441,
-      "crawl_count": 3696,
-      "last_crawl": "2026-12-27T06:39:25.658587+00:00"
+      "crawl_count": 3697,
+      "last_crawl": "2026-12-27T07:19:27.771848+00:00"
     },
     "VPN Setup": {
       "total_crawled": 82860,
-      "crawl_count": 3696,
-      "last_crawl": "2026-12-27T06:39:25.658590+00:00"
+      "crawl_count": 3697,
+      "last_crawl": "2026-12-27T07:19:27.771851+00:00"
     },
     "Network Monitoring": {
       "total_crawled": 70274,
-      "crawl_count": 3696,
-      "last_crawl": "2026-12-27T06:39:25.658593+00:00"
+      "crawl_count": 3697,
+      "last_crawl": "2026-12-27T07:19:27.771854+00:00"
     }
   }
 }
