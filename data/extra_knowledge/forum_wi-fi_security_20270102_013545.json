@@ -1,0 +1,8 @@
+[
+  {
+    "question": "Tell me about AP",
+    "answer": "I understand that the station can't authenticate the AP in this case, but it still seems like it's strictly better for the traffic to be encrypted.",
+    "domain": "general",
+    "source": "hackernews"
+  }
+]
