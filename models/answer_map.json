@@ -15679,5 +15679,6 @@
   "15677": "any idea if this is used in Unifi / TP-Link Omada / Firewalla / Mikrotik or any of the other prosumer stuff, or is this mostly limited to consumer-level hardware?.",
   "15678": "Closed source softwares are like trojan horses, we don't know what they are doing.",
   "15679": "Isn't that going to require at minimum firmware updates for a large portion of the world's APs?.",
-  "15680": "This is what closed source give us."
+  "15680": "This is what closed source give us.",
+  "15681": "I understand that the station can't authenticate the AP in this case, but it still seems like it's strictly better for the traffic to be encrypted."
 }
